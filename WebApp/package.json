@@ -50,9 +50,9 @@
     "typescript": "^3.8.2"
   },
   "scripts": {
-    "start": "rimraf ./build && react-scripts start",
-    "start-server": "cross-env REACT_APP_PROXY=http://localhost:8888 npm run start",
-    "build": "cross-env REACT_APP_USE_PROXY=false react-scripts build",
+    "start": "node init && rimraf ./build && react-scripts start",
+    "start-server": "node init && cross-env REACT_APP_PROXY=http://localhost:8888 npm run start",
+    "build": "node init && cross-env REACT_APP_USE_PROXY=false react-scripts build",
     "test": "cross-env REACT_APP_USE_PROXY=false react-scripts test --env=jsdom",
     "eject": "react-scripts eject"
   },
